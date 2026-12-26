@@ -124,6 +124,12 @@
           "repo_url": "https://github.com/devnotcom",
           "description": { "en": "Turkish software developer community, articles, and event resources.", "tr": "Yazılımcılar için Türkçe makale, etkinlik ve topluluk kaynakları platformu." },
           "tags": ["community", "articles", "education"]
+        },
+        {
+          "name": "DevHub",
+          "repo_url": "https://devhub.com.tr/",
+          "description": { "en": "Free community for developers in Türkiye: developers by city, project sharing and Q&A.", "tr": "Türkiye'deki yazılımcılar için ücretsiz topluluk: geliştiriciler şehir şehir, proje paylaşımı ve soru-cevap." },
+          "tags": ["community", "developers", "open-source"]
         }
       ]
     },
